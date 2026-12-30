@@ -1,0 +1,618 @@
+{
+    "schema":  2,
+    "updatedAt":  "2026-12-30",
+    "attribution":  "节点数据部分来自 MirrorHub (MIT, https://github.com/mihsian77/MirrorHub)；可自由增删。",
+    "usage":  "url 为代理前缀，最终地址 = url + 原始 GitHub URL；url 为空表示直连。",
+    "proxies":  [
+                    {
+                        "name":  "gh-proxy.org",
+                        "url":  "https://gh-proxy.org",
+                        "api":  true,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "官方备用域，API+Release"
+                    },
+                    {
+                        "name":  "github.boringhex.top",
+                        "url":  "https://github.boringhex.top",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 134ms / 3.11MB/s，Release"
+                    },
+                    {
+                        "name":  "proxy.baguoyuyan.com",
+                        "url":  "https://proxy.baguoyuyan.com",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 135ms / 2.92MB/s，Release"
+                    },
+                    {
+                        "name":  "gp.871201.xyz",
+                        "url":  "https://gp.871201.xyz",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 124ms / 2.60MB/s，Release"
+                    },
+                    {
+                        "name":  "github.ihnic.com",
+                        "url":  "https://github.ihnic.com",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 126ms / 2.81MB/s，Release"
+                    },
+                    {
+                        "name":  "hub.ddayh.com",
+                        "url":  "https://hub.ddayh.com",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 128ms / 2.75MB/s，Release"
+                    },
+                    {
+                        "name":  "gh.198962.xyz",
+                        "url":  "https://gh.198962.xyz",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 129ms / 2.81MB/s，Release"
+                    },
+                    {
+                        "name":  "github.880824.xyz",
+                        "url":  "https://github.880824.xyz",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 129ms / 2.88MB/s，Release"
+                    },
+                    {
+                        "name":  "git.951959483.xyz",
+                        "url":  "https://git.951959483.xyz",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 133ms / 2.88MB/s，Release"
+                    },
+                    {
+                        "name":  "gh.996986.xyz",
+                        "url":  "https://gh.996986.xyz",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 138ms / 2.35MB/s，Release"
+                    },
+                    {
+                        "name":  "github.mlmle.cn",
+                        "url":  "https://github.mlmle.cn",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 150ms / 2.35MB/s，Release"
+                    },
+                    {
+                        "name":  "github.lsdfxdk.nyc.mn",
+                        "url":  "https://github.lsdfxdk.nyc.mn",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 168ms / 2.76MB/s，Release"
+                    },
+                    {
+                        "name":  "github.1ms.xx.kg",
+                        "url":  "https://github.1ms.xx.kg",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 199ms / 2.72MB/s，Release"
+                    },
+                    {
+                        "name":  "xsadwsd.kdns.fr",
+                        "url":  "https://xsadwsd.kdns.fr",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "社区 2026-12 实测四项全通，Release 较快"
+                    },
+                    {
+                        "name":  "tvv.tw",
+                        "url":  "https://tvv.tw",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "社区 2026-12 实测四项全通"
+                    },
+                    {
+                        "name":  "fastgit.cc",
+                        "url":  "https://fastgit.cc",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "社区 2026-12 实测四项全通"
+                    },
+                    {
+                        "name":  "gh.gh-proxy.cn/github",
+                        "url":  "https://gh.gh-proxy.cn/github",
+                        "api":  true,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "API 专用透传入口，支持 Release/API"
+                    },
+                    {
+                        "name":  "v6.gh-proxy.org",
+                        "url":  "https://v6.gh-proxy.org",
+                        "api":  true,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 63ms 已验证"
+                    },
+                    {
+                        "name":  "github.788787.xyz",
+                        "url":  "https://github.788787.xyz",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 137ms 已验证"
+                    },
+                    {
+                        "name":  "gh.404cafe.fun",
+                        "url":  "https://gh.404cafe.fun",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 132ms 已验证"
+                    },
+                    {
+                        "name":  "sina.dev",
+                        "url":  "https://sina.dev",
+                        "api":  true,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 167ms 已验证"
+                    },
+                    {
+                        "name":  "github.cnxiaobai.com",
+                        "url":  "https://github.cnxiaobai.com",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 264ms 已验证"
+                    },
+                    {
+                        "name":  "ghproxy.mirror.skybyte.me",
+                        "url":  "https://ghproxy.mirror.skybyte.me",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 754ms 已验证"
+                    },
+                    {
+                        "name":  "ghproxy.net",
+                        "url":  "https://ghproxy.net",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 530ms 已验证"
+                    },
+                    {
+                        "name":  "ghproxy.monkeyray.net",
+                        "url":  "https://ghproxy.monkeyray.net",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 3154ms 已验证"
+                    },
+                    {
+                        "name":  "gh-proxy.gdpicp.top",
+                        "url":  "https://gh-proxy.gdpicp.top",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 121ms 已验证"
+                    },
+                    {
+                        "name":  "ghproxy.stevenzxs.cn",
+                        "url":  "https://ghproxy.stevenzxs.cn",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 315ms 已验证"
+                    },
+                    {
+                        "name":  "gh.noki.icu",
+                        "url":  "https://gh.noki.icu",
+                        "api":  true,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 581ms 已验证"
+                    },
+                    {
+                        "name":  "gh.sixyin.com",
+                        "url":  "https://gh.sixyin.com",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 505ms 已验证"
+                    },
+                    {
+                        "name":  "gitproxy.127731.xyz",
+                        "url":  "https://gitproxy.127731.xyz",
+                        "api":  true,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 522ms 已验证"
+                    },
+                    {
+                        "name":  "gh.noki.eu.org",
+                        "url":  "https://gh.noki.eu.org",
+                        "api":  true,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 884ms 已验证"
+                    },
+                    {
+                        "name":  "git.669966.xyz",
+                        "url":  "https://git.669966.xyz",
+                        "api":  false,
+                        "enabled":  true,
+                        "custom":  false,
+                        "note":  "MirrorHub 704ms 已验证"
+                    }
+                ],
+    "speedResults":  [
+                         {
+                             "name":  "git.669966.xyz",
+                             "url":  "https://git.669966.xyz",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.48789228216615882,
+                             "latencyMs":  1012,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "github.788787.xyz",
+                             "url":  "https://github.788787.xyz",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.59603665112676629,
+                             "latencyMs":  304,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gh-proxy.gdpicp.top",
+                             "url":  "https://gh-proxy.gdpicp.top",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.4260210505095457,
+                             "latencyMs":  414,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "ghproxy.stevenzxs.cn",
+                             "url":  "https://ghproxy.stevenzxs.cn",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.21499443422408679,
+                             "latencyMs":  458,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "github.880824.xyz",
+                             "url":  "https://github.880824.xyz",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  281,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "sina.dev",
+                             "url":  "https://sina.dev",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  339,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gh.996986.xyz",
+                             "url":  "https://gh.996986.xyz",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  437,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gh-proxy.org",
+                             "url":  "https://gh-proxy.org",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  false,
+                             "speed":  0,
+                             "latencyMs":  -1,
+                             "status":  "测速失败",
+                             "err":  "数据不足或读取超时 (0 B)"
+                         },
+                         {
+                             "name":  "github.lsdfxdk.nyc.mn",
+                             "url":  "https://github.lsdfxdk.nyc.mn",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.45734454870223223,
+                             "latencyMs":  838,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gitproxy.127731.xyz",
+                             "url":  "https://gitproxy.127731.xyz",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.3623040268081793,
+                             "latencyMs":  2121,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "xsadwsd.kdns.fr",
+                             "url":  "https://xsadwsd.kdns.fr",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.40133202903099446,
+                             "latencyMs":  396,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "ghproxy.net",
+                             "url":  "https://ghproxy.net",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.27122093630349192,
+                             "latencyMs":  768,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "proxy.baguoyuyan.com",
+                             "url":  "https://proxy.baguoyuyan.com",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  408,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "v6.gh-proxy.org",
+                             "url":  "https://v6.gh-proxy.org",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.0614,
+                             "latencyMs":  314,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "fastgit.cc",
+                             "url":  "https://fastgit.cc",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  718,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "ghproxy.mirror.skybyte.me",
+                             "url":  "https://ghproxy.mirror.skybyte.me",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  444,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gh.sixyin.com",
+                             "url":  "https://gh.sixyin.com",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  978,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "github.1ms.xx.kg",
+                             "url":  "https://github.1ms.xx.kg",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.05750784927510149,
+                             "latencyMs":  320,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gh.198962.xyz",
+                             "url":  "https://gh.198962.xyz",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  406,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "github.cnxiaobai.com",
+                             "url":  "https://github.cnxiaobai.com",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.17711183256435362,
+                             "latencyMs":  552,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gh.gh-proxy.cn/github",
+                             "url":  "https://gh.gh-proxy.cn/github",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.08624067464492946,
+                             "latencyMs":  2785,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "git.951959483.xyz",
+                             "url":  "https://git.951959483.xyz",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  350,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gp.871201.xyz",
+                             "url":  "https://gp.871201.xyz",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.072003228163930219,
+                             "latencyMs":  1616,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "tvv.tw",
+                             "url":  "https://tvv.tw",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  1800,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gh.noki.icu",
+                             "url":  "https://gh.noki.icu",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  555,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "ghproxy.monkeyray.net",
+                             "url":  "https://ghproxy.monkeyray.net",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.46085643301314638,
+                             "latencyMs":  2482,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "github.mlmle.cn",
+                             "url":  "https://github.mlmle.cn",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  465,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "github.ihnic.com",
+                             "url":  "https://github.ihnic.com",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.42253093834910233,
+                             "latencyMs":  459,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "github.boringhex.top",
+                             "url":  "https://github.boringhex.top",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  328,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "hub.ddayh.com",
+                             "url":  "https://hub.ddayh.com",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.2404,
+                             "latencyMs":  314,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gh.404cafe.fun",
+                             "url":  "https://gh.404cafe.fun",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.040937456045796093,
+                             "latencyMs":  347,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         },
+                         {
+                             "name":  "gh.noki.eu.org",
+                             "url":  "https://gh.noki.eu.org",
+                             "connOk":  true,
+                             "skipped":  false,
+                             "ok":  true,
+                             "speed":  0.01,
+                             "latencyMs":  1067,
+                             "status":  "OK (206)",
+                             "err":  ""
+                         }
+                     ]
+}
